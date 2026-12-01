@@ -1,7 +1,7 @@
-# 12-Week Fitness Operating System: Master Implementation Plan (Redesigned)
+# 12-Week Fitness Operating System: Master Implementation Plan (V3 — Post-Review)
 
 **Target User:** 15-year-old male student (Tamil Nadu, India; commercial gym access; school & exam schedule)  
-**Design Basis:** `FITNESS_SYSTEM_DESIGN_PRINCIPLES.md` & `comprehensive_fat_loss_research_dossier_v2.md`  
+**Design Basis:** `FITNESS_SYSTEM_DESIGN_PRINCIPLES.md`, `comprehensive_fat_loss_research_dossier_v2.md`, & `DESIGN_DECISION_RETROSPECTIVE_AND_VALIDATION.md`  
 **Core Rule:** This system prioritizes **safety, growth, school performance, and consistency**. It does not prescribe calorie counting, fasting, or guaranteed weight/physique outcomes.
 
 ---
@@ -10,7 +10,7 @@
 
 | Pillar | Weekly Anchor | Time / Effort | Evidence / Heuristic Note |
 | :--- | :--- | :--- | :--- |
-| **1. Resistance Training** | 3x/week Distinct Full-Body (Mon/Wed/Fri) | 45–55 min/session | Evidence-based (Lloyd et al., 2014; Stricker et al., 2020); 45–55 min is a practical heuristic |
+| **1. Resistance Training** | 3x/week Distinct Full-Body (Mon/Wed/Fri) | **50–65 min/session** (45–50 min if supersetting accessories) | 2–3x/wk RT is evidence-based (Lloyd et al., 2014; Stricker et al., 2020); session duration is a realistic commercial-gym estimate |
 | **2. Cardiovascular Fitness** | 2x/week Moderate Cardio (Tue/Thu) + daily walking | 25–30 min/session | Supports ≥60 min/day avg MVPA (Bull et al., 2020; Khadilkar et al., 2023) |
 | **3. Nutrition** | Plate Method + Protein-at-Every-Meal | No calorie tracking | Practical heuristic aligned with ICMR-NIN (2020) & AAP/IAP guidelines |
 | **4. Recovery** | 8–10 hours sleep/night + 2 rest days/week | Screens off ~45 min pre-bed | 8–10 h is evidence-based (Paruthi et al., 2016); 45-min screen rule is a heuristic |
@@ -20,7 +20,7 @@
 
 ## 2. Redesigned 3-Day Full-Body Resistance Training Program
 
-**Why 3 Distinct Full-Body Sessions?** Each session hits all major movement patterns while rotating emphasis (squat/horizontal push, hinge/incline push, unilateral/overhead push) and distributing calves, arms, rear/lateral delts, and core across the week without exceeding 45–55 minutes.
+*Time-Saving Option:* If short on time, **superset** the final two accessory/core exercises (e.g., Calves + Core, or Lateral Raise + Bicep Curl) to finish in ~45–50 minutes.
 
 ### Day 1 (Monday) — Squat, Horizontal Push, Vertical Pull + Rear Delts/Calves/Core
 1. **Goblet Squat or Barbell Back Squat:** 3 sets × 8–12 reps (Rest: 2 min)
@@ -49,10 +49,12 @@
 6. **Standing or Seated Calf Raise:** 2 sets × 12–15 reps (Rest: 60 sec)
 7. **Farmer's Walk or Side Plank:** 2 sets × 30 sec (Rest: 60 sec)
 
-### Objective Progression Rules (Double Progression)
+### Technique-First & RIR-Gated Progression Rules
 - **Effort Target:** Stop every set with **1–3 reps in reserve (RIR)**—never grind to failure or test 1RM.
-- **When to Increase:** When you complete the **top of the rep range** (e.g., 3×12) with clean form on all sets, add **2.5 kg** (upper body) or **2.5–5 kg** (lower body) next session.
-- **When to Maintain / Reduce:** If form breaks down or sleep was <6.5 hours, maintain weight or drop 1 set per exercise.
+- **When to Increase Load:** Only when you hit the **top of the rep range** (e.g., 3×12) with **clean technique** AND **≥1 RIR** on all sets:
+  - *Compound Lifts:* Add **2.5 kg** (upper body) or **2.5–5 kg** (lower body).
+  - *Small Isolations (Lateral Raises, Curls, Pushdowns):* If the smallest gym jump (e.g., 2.5 kg) is >10% of the current weight, **expand the rep range** to 12–15 or 15–20 reps before jumping, or use 1–1.25 kg micro-plates.
+- **When to Maintain / Reduce:** If form breaks down, RIR drops to 0, or sleep was <6.5 hours, maintain weight or drop 1 set per exercise.
 
 ---
 
@@ -71,6 +73,6 @@
 
 ## 5. Four 12-Week Programming Phases
 - **Phase 1 (Weeks 1–3 — Foundation):** Learn clean technique, complete ≥80% of sessions with 2–3 RIR, zero joint pain.
-- **Phase 2 (Weeks 4–6 — Gradual Progression):** Apply double progression on core lifts; optionally add 1 light interval session.
+- **Phase 2 (Weeks 4–6 — Gradual Progression):** Apply technique-first progression on core lifts; optionally add 1 light interval session.
 - **Phase 3 (Weeks 7–9 — Consolidation):** Maintain consistency through mid-term school workload; use Minimum Viable Week (2x/wk) if exams hit.
 - **Phase 4 (Weeks 10–12 — Evaluation & Refinement):** Consolidate strength/fitness gains; review 12-week trends.
