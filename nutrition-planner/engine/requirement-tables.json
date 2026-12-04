@@ -1,0 +1,120 @@
+{
+  "engine": "requirements_engine.py v1.0",
+  "generated": "2026-12-04",
+  "governance": "methodology v1.1 §5.3-5.4; family-profile v1.1 APPROVED (C1-C6)",
+  "members": {
+    "A": {
+      "label": "A",
+      "bmi": 30.5,
+      "bmr_mifflin": 1818.8,
+      "band": "16-18",
+      "minor": true,
+      "blocked": false,
+      "energy_provisional_kcal": {
+        "unadjusted_x_PAR": 2546.0,
+        "india_adjusted_x_PAR": [
+          2241.0,
+          2292.0
+        ]
+      },
+      "protein_actual_wt_g": {
+        "ear_floor": 59.5,
+        "rda_check": 73.1
+      },
+      "energy_floor_kcal": 3320,
+      "crosscheck_divergence_pct": -23.3
+    },
+    "B": {
+      "label": "B",
+      "bmi": 41.7,
+      "bmr_mifflin": 1300.0,
+      "band": "10-12",
+      "minor": true,
+      "blocked": true,
+      "energy_reference_floor_kcal": 2220,
+      "protein_reference_g": "EAR 26.2 / RDA 31.8 (at ref 34.9 kg)",
+      "individualized": null
+    },
+    "C": {
+      "label": "C",
+      "bmi": 32.0,
+      "bmr_mifflin": 1396.5,
+      "band": "adult",
+      "minor": false,
+      "blocked": false,
+      "energy_provisional_kcal": {
+        "unadjusted_x_PAR": 1955.0,
+        "india_adjusted_x_PAR": [
+          1720.0,
+          1760.0
+        ]
+      },
+      "protein_actual_wt_g": {
+        "ear_floor": 52.8,
+        "rda_check": 66.4
+      },
+      "energy_reference_bands_kcal": {
+        "sedentary": 1660,
+        "moderate": 2130,
+        "heavy": 2720
+      }
+    }
+  },
+  "screening": {
+    "A_bmi_age": {
+      "bmi": 30.5,
+      "p95_range": [
+        25.2,
+        27.5
+      ],
+      "severe_threshold_range": [
+        30.2,
+        33.0
+      ],
+      "verdict": "BMI 30.5 exceeds EVERY published 95th-percentile cutoff for a 16-y boy (25.2–27.5 kg/m² across sources/age-in-months) → obesity category (≥95th percentile), robust across the range. It sits at/above the 120%-of-95th 'severe obesity' threshold at the low end (30.2) and below it at the high end (33.0); exact percentile/z-score requires a formal growth chart (paediatric gate C4). Adult BMI classes do not apply under 20 y."
+    },
+    "B_bmi_age": {
+      "bmi": 41.7,
+      "verdict": "REPORTED VALUES UNVERIFIED (C2 gate). If accurate, BMI 41.7 is ~2× the 95th-percentile BMI for an 11-y boy (≈21.0–22.0 kg/m², approximate) — far above; paediatric assessment is a prerequisite, not a diet plan."
+    },
+    "C_bmi": 32.0
+  },
+  "sources": {
+    "energy_protein_bands": "doc 01 §1.2/§2.1 = ICMR-NIN 2020 Tables 1a/1b/2a [S1]",
+    "par_india_adjustment": "doc 01 §1.1 [S1]",
+    "women_micros": "doc 01 §4/§5 = ICMR-NIN 2020 Tables 3-4 [S1]",
+    "bmi_age_cutoffs": "CDC 2000-style published tables, retrieved 2026-12-04 (ranges)",
+    "anchors": "[S1], [S4] DGI-2024, [S5] WHO, [S38]/[S39], [S21]"
+  },
+  "pending_S2": [
+    "adolescent micronutrient RDAs (16-18y, 10-12y)",
+    "primary BMR pattern equations",
+    "moderate/heavy PAR values",
+    "E/K/Se/K AI values",
+    "child fibre scaling"
+  ],
+  "gates": {
+    "B": "individual calculations BLOCKED pending re-measurement (C2); paediatric first if confirmed",
+    "A": "no weight-management intervention without professional assessment (C3-C4); floor 3320 governs",
+    "C": "independent assessment cleared (C5); activity confirmation pending; >=1500 kcal floor without supervision"
+  },
+  "assumptions_register": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10",
+    "U11",
+    "U12"
+  ],
+  "self_checks": {
+    "passed": 13,
+    "total": 13,
+    "failed": []
+  }
+}

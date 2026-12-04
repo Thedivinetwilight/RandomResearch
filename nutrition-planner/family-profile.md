@@ -1,6 +1,7 @@
 # Family Profile — Stage 1A Intake (Consolidated)
 
-**Status: DRAFT — PENDING FAMILY APPROVAL** · compiled 2026-12-04 · Stage 1A deliverable
+**Status: APPROVED (2026-12-04)** · compiled 2026-12-04 · Stage 1A deliverable
+**Owner clarifications at approval (C1–C6):** (C1) household is definitively **THREE members — no fourth**; (C2) Member B's height/weight **must be re-measured before individual nutritional calculations**; (C3) Member A's assessment must use **adolescent BMI-for-age references and growth information, not adult BMI classifications**; (C4) any intentional weight-management intervention for **either minor requires appropriate professional assessment**; (C5) Member C's adult nutritional assessment **may proceed independently**; (C6) missing non-blocking preferences **may be collected later**.
 **Governance:** `stage1-planning-methodology.md` v1.1 (APPROVED) §2 / Appendix B; research library `research/` docs 01–13 incl. independent audit (commit `59ba5c5`) are permanent references.
 **Privacy:** Members are labeled **A / B / C**. No names, Aadhaar, phone numbers, addresses, or other identifying information were collected or are stored (safeguard 7). Health data recorded only as food-relevant (safeguard 6).
 **No meal plan and no calorie targets are contained in this document, by design.** Individual requirement tables are computed in Stage 1C from ICMR-NIN 2020 values (doc 01 §1.2/§2.1) with `[Reference]` / `[Individualized]` tags per methodology §5.3.
@@ -15,7 +16,7 @@
 | **B** | Male | 11 | Child | Football (frequency UNKNOWN) |
 | **C** | Female | 46 | Mother — primary cook (assumed from intake note; the only female listed — **confirm**) | Work/household routine UNKNOWN; yoga participation unconfirmed |
 
-> **Confirmation item (blocking):** the Section-1 intake answer was "3–4 people"; the roster above lists 3. **Is there a 4th member** (e.g., the person running this intake) who eats home meals? If yes, this profile is incomplete until that member's row is added. Also confirms whether C is "the mother" referenced in the cooking arrangements.
+> **RESOLVED (clarification C1, 2026-12-04):** the household is definitively **three members — no fourth member**. Member C is the mother/primary cook. The earlier "3–4 people" answer is superseded.
 
 ## 2. Per-member intake (methodology §2.1, fields 1–14)
 
@@ -54,7 +55,7 @@
 
 | Member | BMI (as reported) | Screening flag | Gate before any calculation |
 |---|---|---|---|
-| **A** (16 y) | 30.5 | Well above the 95th BMI-percentile for a 16-year-old boy (~26); obesity range | **Physician/paediatrician consult before any energy adjustment.** No restrictive target (methodology §2.3: no weight-loss goals under 18 without a doctor; floors, never caps). Gym training → protein/micronutrient floors prioritized from the 16–18 band (doc 01 Tables 1b/2a) while the consult is pending. |
+| **A** (16 y) | 30.5 | **Adolescent BMI-for-age framing (clarification C3):** published 95th-percentile cutoffs for a 16-y boy span ≈25.2–27.5 kg/m² (varies by age-in-months and reference vintage); 30.5 exceeds **every** published cutoff → obesity category (≥95th percentile), and at/above the 120%-of-95th "severe obesity" threshold at the low end of the range (1.2×25.2 ≈ 30.2) while below it at the high end (1.2×27.5 ≈ 33.0). Exact percentile/z-score to be read from a formal growth chart. Adult BMI classes (25/30) do **not** apply under 20 y. | **No energy reduction and no cap — the ICMR 16–18 band floor governs (Stage 1C).** Any intentional weight-management intervention requires **professional assessment** before it touches the plan (clarification C4); the engine records this gate, never a target. Protein floors prioritized from the 16–18 band (doc 01 Table 2a) given gym training. |
 | **B** (11 y) | 41.7 *if accurate* | **Measurements internally atypical:** 120 cm is well below the ~140–145 cm median for 11 y, and 60 kg is far above the 99th percentile for age. Either value could be a recording error. | **BLOCKED — verification required before any nutritional calculation** (owner-flagged + safeguard 3). Re-measure at home (stadiometer/scale) or at a clinic; **if the figures are confirmed, paediatric assessment is warranted** (growth and weight together — this combination should not be managed by a diet plan alone). |
 | **C** (46 y) | 32.0 | Obesity range by WHO (≥30) and Indian/Asian cut-points (≥25) | **Assessed independently** (safeguard 4): her own individualized table in Stage 1C from her height/weight/activity — never folded into household averages. The "relatively low-calorie" objective applies to adults only within safe ranges; any therapeutic deficit requires physician/dietitian confirmation. Activity band UNKNOWN until yoga question is answered → `[Reference]` label until then. |
 
@@ -82,10 +83,10 @@
 
 ## 7. Missing information
 
-### 7.1 Blocking (must resolve before Stage 1C calculations)
-1. **B's height/weight verification** (§4) — re-measured values, or a paediatric visit outcome.
-2. **Household size confirmation** (§1) — 3 listed vs "3–4" answered earlier; if a 4th member eats home meals, their row is required. Also confirms C = "mother".
-3. **Physician gate for A** — this is a standing recommendation, not a data request: no energy adjustment for A until a doctor/dietitian has seen the BMI flag. (Profile can be approved with this gate recorded.)
+### 7.1 Blocking items — resolution status (updated at approval, 2026-12-04)
+1. **B's height/weight verification** — **OPEN; carried as a Stage 1C gate.** B's individualized calculations remain blocked until re-measured values exist (clarification C2). `[Reference]` age-band scaffolding in Stage 1C is not an individualized calculation and is provided.
+2. **Household size confirmation** — **RESOLVED:** definitively three members, no fourth (clarification C1); C = mother confirmed.
+3. **Professional-assessment gate for the minors** — **RESOLVED as a standing gate (clarifications C3–C4):** A's assessment uses adolescent BMI-for-age references, not adult BMI classes; any intentional weight-management intervention for A or B requires professional assessment before it affects the plan. Stage 1C records the gate; it sets no reduction.
 
 ### 7.2 Later-fill (non-blocking; profile can be approved without them)
 4. **Per-member favorite dishes (top 5) and dislikes** — the taste-first core; needed before the Stage 1C dish-rotation pools are built. Highest-value later-fill item.
@@ -104,4 +105,6 @@
 - **No meal plan will be generated before profile approval.**
 
 ---
+**Version history:** v1.0 DRAFT compiled 2026-12-04 → **v1.1 APPROVED 2026-12-04** (clarifications C1–C6 recorded above; §1 confirmation item resolved; §4 Member-A screening reframed to adolescent BMI-for-age per C3; §7.1 updated to resolution status).
+
 *Compiled under methodology v1.1 §2.3: missing data → `[Reference]` values with labels, never invented; medical flags add constraints and physician gates, they never block planning of the rest of the household. All research references (docs 01–13, S1–S64, evidence grades, the 12 flagged unresolved claims) remain permanent and unmodified by this document.*
