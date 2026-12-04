@@ -21,6 +21,7 @@
 | 10 | `10-bibliography.md` | Research bibliography with traceable sources |
 | 11 | `11-unresolved-questions-limitations.md` | Unresolved questions & research limitations |
 | 12 | `12-implementation-recommendations.md` | Implementation recommendations + final research audit & coverage matrix |
+| 13 | `13-independent-audit-report.md` | **Independent scientific & technical audit of the full library (2026-12-04)** — primary-source re-verification, 38 corrections applied, uncertain claims flagged not modified |
 
 Additional domains covered across documents: meal-planning science (H) → docs 4, 8, 12; practical family cooking (K) → docs 4, 6, 12; affordable nutrition (L) → docs 3, 8, 12.
 

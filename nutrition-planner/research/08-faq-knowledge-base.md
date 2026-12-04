@@ -30,13 +30,13 @@ Anticipated family questions, answered in the fixed 5-part format: **Direct answ
 
 **Q4. Does reheating rice change its nutritional properties?**
 **Answer:** It changes starch structure (some resistant starch forms) and, if done poorly, creates a safety risk — not a nutritional downgrade per se.
-**Science:** Cooling gelatinised rice retrogrades starch into RS3 (≈0.64 → 1.65 g/100 g fresh → refrigerated+reheated) [S19, S20]; RS3 lowers postprandial glucose. *B. cereus* spores survive cooking; toxins formed at room temperature survive reheating — reheating kills bacteria but not preformed toxin [S27].
+**Science:** Cooling gelatinised rice retrogrades starch into RS3 (RS3 fraction ≈0.64 → 1.65 g/100 g fresh → refrigerated+reheated [S20]; the T1D RCT measured total RS 7.5 → 12.0 g/100 g [S19]); RS3 lowers postprandial glucose. *B. cereus* spores survive cooking; toxins formed at room temperature survive reheating — reheating kills bacteria but not preformed toxin [S27].
 **Evidence:** Established (starch science; food microbiology [S27]).
 **TN application:** Cool leftovers shallow within 1–2 h, fridge, reheat once piping hot; thattu/kanji reuse patterns are safe when cooled fast.
 **Exceptions:** Diabetics on insulin — glucose monitoring before adopting cooling strategies [S19]; rice left out overnight is always discarded.
 
 **Q5. Are millets necessary?**
-**Answer:** Not "necessary" — but valuable: 30–40% of cereal intake as millets is ICMR's inclusion target [S4], and Kongu tradition (ragi, jonna, kambu, koozh) makes them culturally effortless for this family. They are nutrient-dense foods, not magic.
+**Answer:** Not "necessary" — but valuable: 30–40% of cereal intake as millets is ICMR's inclusion target in the guideline text (body-weight table: 20–30% adults, 20% children ≤10 y) [S4], and Kongu tradition (ragi, jonna, kambu, koozh) makes them culturally effortless for this family. They are nutrient-dense foods, not magic.
 **Science:** Ragi calcium ≈340–355 mg/100 g (widely cited IFCT value); bajra/jowar fibre and mineral density; millets fit the ≤45%-cereal-energy and ≥50%-whole-grain targets [S4].
 **Evidence:** Established composition; "superfood/therapeutic" claims beyond nutrient density are uncertain.
 **TN application:** Breakfast/snack rotation: ragi mudade, jonna rotti, kambu dosa, koozh, ellu urundai (winter). Rice stays for lunch/dinner (R2).
@@ -111,7 +111,7 @@ Anticipated family questions, answered in the fixed 5-part format: **Direct answ
 
 **Q15. What is the best breakfast composition?**
 **Answer:** For a growing member: a **fermented carb base + a protein accompaniment + a vitamin-C/produce element** — e.g., idli/dosa + sambar (or egg curry/boiled egg for non-veg) + fruit/curd. For adults: similar, portion-scaled.
-**Science:** Breakfast quality associates with better diet quality and cardiometabolic markers in cohorts [S44]; protein+fibre at breakfast improves satiety and glucose stability; fermented bases carry iron-bioavailability advantages [S21].
+**Science:** Breakfast skipping associates with larger waist circumference and worse insulin/lipid profiles in adulthood (observational [S44]); school-performance effects are weaker/mixed; protein+fibre at breakfast improves satiety; fermented bases carry iron-bioavailability advantages [S21].
 **Evidence:** Observational associations established; RCT picture mixed [S45] — hence "helpful, not magic."
 **TN application:** Rotation pools from doc 2 §3 (idli, dosa, adai, pongal, upma-broken-wheat, appam, puttu, koozh, ragi mudade, thattu zero-waste); tiffin-safe formats for school/office.
 **Exceptions:** Intermittent-fasting adults (individual choice, doctor-aware); infants (breastmilk → complementary per doc 5 §2).
@@ -131,9 +131,9 @@ Anticipated family questions, answered in the fixed 5-part format: **Direct answ
 **Exceptions:** Drug-food timing interactions — always defer to prescription instructions.
 
 **Q18. Does drinking water before meals help?**
-**Answer:** Modestly, yes for energy intake in some trials — 500 ml ~30 min before meals produced small weight-loss benefits in RCTs (e.g., Davy et al. 2008, *Obesity*); effects are small and not a strategy to chase. Hydration itself matters more in Salem heat.
+**Answer:** Modestly, yes for energy intake in some trials — 500 ml ~30 min before a meal cut meal energy intake ~13% (~74 kcal) in an acute crossover RCT in obese older adults (Davy et al. 2008, *J Am Diet Assoc* [S64]); longer-term preload trials suggest small weight effects. Not a strategy to chase — hydration itself matters more in Salem heat.
 **Science:** Preload gastric distension → partial satiety signal; calorie-free preloads can modestly reduce meal energy.
-**Evidence:** Limited RCT evidence, small effects (named study, no URL verification in this phase — see doc 10 convention).
+**Evidence:** Limited RCT evidence, small effects ([S64] — URL verified 2026-12-04 during the independent audit; journal corrected from *Obesity* to *J Am Diet Assoc*, outcome corrected from "weight loss" to acute meal-intake reduction).
 **TN application:** Water/buttermilk before lunch-dinner in heat; traditional electrolyte drinks (panakam, nungu neer, ellu neer) as part of hydration, not as medicine.
 **Exceptions:** GI reflux sufferers (large preloads may worsen); kidney/heart failure fluid restrictions — physician-set.
 
@@ -211,7 +211,7 @@ Anticipated family questions, answered in the fixed 5-part format: **Direct answ
 
 **Q29. How should portions differ between family members?**
 **Answer:** Via the portion matrix: same dishes, different quantities — e.g., working father 1.5–2 kappal rice + double protein side; sedentary mother 1–1.25 kappal; 14-year-old 1.5 kappal + extra egg/curd; 8-year-old 1 kappal; elderly 1 kappal soft + protein-forward sides.
-**Science:** ICMR energy bands differ 2–3× across family members (1070→3470 kcal ✅ [S1]); protein per kg is *higher* for children (0.87–1.40 g/kg vs adult 0.83 ✅).
+**Science:** ICMR energy bands differ ~2–3×+ across family members (1070→3470 kcal ≈ 3.2× ✅ [S1]); protein per kg is *higher* for children (0.87–1.40 g/kg vs adult 0.83 ✅).
 **Evidence:** Established.
 **TN application:** Portion matrix is a plan-output standard (methodology §1.2 D1); visual cues (kappal/ladle counts) make it practical without scales.
 **Exceptions:** Medical conditions override generic bands (doc 7).

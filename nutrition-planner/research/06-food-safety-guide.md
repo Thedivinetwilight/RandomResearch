@@ -56,7 +56,7 @@ FIFO discipline; date+contents labels on every container; weekly fridge audit; *
 Verified mechanism [S27]:
 1. *B. cereus* **spores survive normal cooking** (emetic toxin heat-stable to 121 °C).
 2. Cooked rice left warm/room-temp → spores germinate → bacteria multiply (5–50 °C window) → **preformed toxin**.
-3. **Reheating kills bacteria but NOT the preformed toxin** — "reheated rice syndrome" (vomiting, 6–12 h onset) is a *cooling* failure, not a reheating failure [S27].
+3. **Reheating kills bacteria but NOT the preformed toxin** — "reheated rice syndrome" (emetic vomiting typically 0.5–6 h; diarrhoeal form 6–15 h — standard *B. cereus* toxicology) is a *cooling* failure, not a reheating failure [S27].
 
 Household protocol (validator-enforced):
 - Cook rice → serve immediately → **cool leftovers in shallow containers within 1–2 h** → fridge ≤1 h ideal [S27, S28].

@@ -42,7 +42,7 @@
 | Jonna (sorghum) | ≈340–350 | ≈9–10 g | ≈72 g | ≈3 g | ≈6–7 g | tannin variety-dependent; Mg, Zn |
 | Kambu (pearl millet/bajra) | ≈360 | ≈11 g | ≈65 g | ≈5 g | ≈6–12 g | **Iron ≈8 mg (commonly cited; verify IFCT)**; Mg |
 | Samai (foxtail millet) | ≈360–380 | ≈7–8 g | ≈72 g | ≈4 g | ≈5–8 g | Fe, Mg; easy to digest |
-| Varagu (kambu/short-grain millet) | ≈340–360 | ≈6–7 g | ≈70 g | ≈4 g | ≈6–8 g | Kongu/hill belts |
+| Varagu (little millet/short-grain — Tamil *varagu*; distinct from kambu/pearl millet) | ≈340–360 | ≈6–7 g | ≈70 g | ≈4 g | ≈6–8 g | Kongu/hill belts |
 | Maize/corn | ≈350–365 | ≈8–9 g | ≈74 g | ≈4 g | ≈6–7 g | jonna-rotti cousin; tryptophan note: needs alkali (nixtamalization absent in Indian use — pair with dal/milk) |
 | Tapioca (cassava) | ≈112–160 | ≈0.5–1 g | ≈27–38 g | ≈0.3 g | ≈1–2 g | energy-only tuber; cheap Kongu/Kerala staple |
 
@@ -154,7 +154,7 @@ Household rotation: groundnut (TN default), gingelly (Kongu/Chettinad aroma), mu
 1 kappal COOKED rice (≈190 g) ≈ 240–260 kcal · 4.5–5.5 g protein
 Daily cereal budget (ICMR 2024 plate, 2000 kcal): cereals ≈250 g raw weight/day ✅ [S4]
   — for a 2710 kcal moderate-activity man: scale up proportionally (~300–340 g cereals)
-Millet share target: 30–40% of cereals [S4] — Kongu rotation delivers this authentically
+Millet share target: 30–40% of cereals per the guideline text; the body-weight table gives 20–30% for adults and 20% for children ≤10 y [S4] — Kongu rotation delivers this authentically
   (jonna rotti, ragi mudade, kambu dosa, koozh slots) without replacing rice.
 ```
 

@@ -85,7 +85,7 @@ ICMR 2024 cautions routine supplement use [S4]; whole foods deliver protein + mi
 Liver/kidney do this; no product evidence; some herbal supplements have documented liver-injury reports. **Instead:** fibre, fluid, whole-food pattern.
 
 **M24. "Alkaline diet changes body pH / prevents disease."** — `FALSE`
-Blood pH is tightly buffered (97%? — physiologically rigid); diet affects urine pH only; "acid-ash" theory doesn't translate to blood pH claims. **Instead:** plenty of produce (real benefit: fibre/micronutrients/potassium).
+Blood pH is tightly buffered within a narrow physiological range (≈7.35–7.45); diet influences urine pH only — the "acid-ash" theory does not translate into blood-pH or disease claims. **Instead:** plenty of produce (real benefit: fibre/micronutrients/potassium).
 
 **M25. "Supplements replace missing meals/foods."** — `FALSE`
 Supplements address documented gaps (B12, D, iron — physician-tested [S48–S53]); they carry no fibre/phytonutrient matrix and can overshoot (TULs exist in ICMR 2020 [S1]).

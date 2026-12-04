@@ -38,8 +38,8 @@ Everything listed in the brief maps to at least one artifact (matrix above). Thr
 - Every significant claim carries an `[S#]` key resolving to doc 10 (source, URL, access date, grade). ✅
 - **✅-marked values** (energy/protein tables, WHO keys, GI figures, iron-inhibition %, B12/vit-D prevalence) were taken from fetched/verified primary or near-primary sources (ICMR brief note [S1], WHO fact sheets [S5, S6], named studies). 
 - **≈-marked values** are engineering estimates — never presented as measured fact anywhere. 
-- Exception convention, stated in-file: doc 08 FAQ cites one named RCT (Davy 2008, pre-load water study) without URL; it is the only such citation (doc 11 §4.2). 
-- **No invented citations or statistics were found in this audit** — every number traced to either an [S#] key, an explicit estimate label, or a stated household calibration target (doc 03 §1, to be verified at Stage 1A/1B).
+- Exception convention: the doc 08 FAQ's named RCT (Davy 2008, pre-load water study) was URL-unverified at writing; the independent audit (doc 13) verified it, corrected its journal to *J Am Diet Assoc*, and registered it as [S64]. 
+- **No invented citations or statistics were found in this self-audit** — every number traced to either an [S#] key, an explicit estimate label, or a stated household calibration target (doc 03 §1, to be verified at Stage 1A/1B). *Superseded in part by the independent audit (doc 13): three author attributions (S13, S16, S33), one journal name (Q18 Davy) and one publication year (S47) were corrected there; all numbers and statistics themselves stood.*
 
 ### 2.3 Numeric-claim audit (spot re-check of load-bearing figures)
 | Claim | Value | Consistent across docs? |
@@ -98,4 +98,4 @@ Fields that unblock the most work first: (1) per-member age/sex/weight/height/ac
 
 ## Closing note
 
-The Stage 1B library (13 files, ~1,900 lines, 63 graded sources) stands on verified primary standards where it counts — ICMR-NIN 2020 requirement tables, WHO safety keys, FAO protein-quality methodology, named RCTs and national surveys — and labels every estimate honestly. The methodology (Stage 1 v1.1, approved) governs *how* the system is built; this library governs *what it knows*. Next gate: **user review of Stage 1B → Stage 1A family intake**. No meal plan, no member targets, and no preferences are assumed anywhere in these documents.
+The Stage 1B library (13 files + audit addendum doc 13, ~2,200 lines, 64 registered sources) stands on verified primary standards where it counts — ICMR-NIN 2020 requirement tables, WHO safety keys, FAO protein-quality methodology, named RCTs and national surveys — and labels every estimate honestly. The methodology (Stage 1 v1.1, approved) governs *how* the system is built; this library governs *what it knows*. Next gate: **user review of Stage 1B → Stage 1A family intake**. No meal plan, no member targets, and no preferences are assumed anywhere in these documents.

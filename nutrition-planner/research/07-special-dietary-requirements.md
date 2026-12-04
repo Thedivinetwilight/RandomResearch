@@ -19,13 +19,13 @@ Governing rule: the planner **works inside** medical constraints and flags every
 ## 1. Diabetes & prediabetes (India: 11.4% diabetes, 15.3% prediabetes [S12])
 
 - **Staples are not banned** (methodology R2/R5.5): rice stays; the levers are variety, portion, accompaniment, and sequencing.
-- Verified GI evidence: parboiled rice GI ≈58–67 vs raw-milled white ≈79–83 [S16, S18]; brown rice ≈57.6 vs white ≈79.6, and **legume addition to rice meals further lowers glycaemic response** [S17, S18]; cooling+reheating rice forms RS3 (≈0.64→1.65 g/100 g) with lower postprandial glucose — **but insulin-treated T1D patients had more hypoglycaemic episodes on cooled rice** [S19]: for medicated members, glucose monitoring, not blanket cooling advice.
+- Verified GI evidence: parboiled rice GI ≈58–67 vs raw-milled white ≈79–83 [S16, S18]; brown rice ≈57.6 vs white ≈79.6, and **legume addition to rice meals further lowers glycaemic response** [S17, S18]; cooling+reheating rice forms RS3 (RS3 fraction ≈0.64→1.65 g/100 g [S20]; the T1D trial's total-RS basis was 7.5→12.0 g/100 g [S19]) with lower postprandial glucose — **but insulin-treated T1D patients had more hypoglycaemic episodes on cooled rice** [S19]: for medicated members, glucose monitoring, not blanket cooling advice.
 - Household design: sambar/kootu (dal-fibre) *with* rice; poriyal volume before rice; protein at every main meal (slows gastric emptying); whole/minimally-polished cereals ≥50% target [S4]; millets 30–40% of cereals [S4]; sugary payasam → occasional slot; fruit whole, not juiced; jaggery is still sugar.
 - Meal sequencing (vegetable/protein before staple) is a low-cost, taste-safe lever — consistent with §5.8 identity protection (nothing unrecognizable; just order and quantities).
 
 ## 2. Hypertension (India: 35.5% [S12])
 
-- Context: mean salt intake ≈8–11 g/day vs WHO <5 g ✅ [S13, S14]; CVD is India's leading death class [S14 context].
+- Context: mean salt intake ≈8–11 g/day vs WHO <5 g ✅ [S13, S14]; CVD is India's leading death class (WHO/GBD context — named-standard sourcing; citation cleanup at Stage 1C).
 - Levers: **salt ladder** — gradual 10–15% reductions per cycle (palate adapts; abrupt cuts fail and break acceptance); hidden-salt audit (pickle, podi, papad, pappu-salt, bakery/external foods); potassium-rich foods (greens, banana, coconut water, dals — **kidney-disease caveat: physician first**); acidity+herbs+spice replace salt satisfaction (doc 4 §7.4).
 - Fermented/preserved items (pickles, podi with salt) become *condiment-slot* items (teaspoon, not tablespoon).
 

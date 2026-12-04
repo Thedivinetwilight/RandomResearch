@@ -43,7 +43,7 @@ TEE (total energy expenditure) = BMR × PAL
 | Boys | 16–18 y | 3320 | 52 | 64.4 kg |
 | Girls | 16–18 y | 2500 | 45 | 55.7 kg |
 
-Notes (all from [S1]): children/adolescents computed at **moderate** activity; actual requirements must be adjusted for actual weight and activity; these are *reference* values — the planner's individualization chain (methodology §5.3) applies them per member. **Boys 16–18 y (+300 kcal vs 2010) and 13–15 y (+110) saw the largest upward revision** — adolescence is energy-expensive.
+Notes (all from [S1]): children/adolescents computed at **moderate** activity; actual requirements must be adjusted for actual weight and activity; these are *reference* values — the planner's individualization chain (methodology §5.3) applies them per member. **Boys 16–18 y (+300 kcal vs 2010) and 13–15 y (+110) saw the largest upward revision** — adolescence is energy-expensive. **Source-internal inconsistency (1–3 y):** Table 1a lists 1070 kcal while Table 1b lists 1110 — Table 1b's own kcal/kg column (83 × 12.9 kg ≈ 1070) supports 1070; the range is carried pending full-book ([S2]) confirmation.
 
 ### 1.3 Energy balance & weight management (established)
 
@@ -93,7 +93,7 @@ Basis: FAO/WHO/UNU 2007 approach — median obligatory nitrogen loss → **EAR 0
 
 - FAO 2013 recommends **DIAAS** (Digestible Indispensable Amino Acid Score, true *ileal* digestibility of each indispensable amino acid vs reference protein) replacing PDCAAS. ICMR 2020 adopted DIAAS [S1].
 - Practical ranking for our system (established direction, values per IFCT/DIAAS literature): **egg/milk/fish ≈ highest quality (DIAAS ≈100+); pulses and cereals individually lower and complementary — cereal first-limiting AA = lysine, legume = methionine.** A rice+wheat+cereal-legume-milk day at 3:1:2.5 achieves complementation without any single "super protein" (the ICMR's own logic, [S1]).
-- **Per-meal dose and distribution (emerging→established for adults; clear for older adults):** MPS plateaus near **0.24 g/kg per meal in young men** and near **0.40 g/kg per meal in men ~71 years** [S33]; elderly respond to 20 g (rest) up to 40 g (post-exercise) per serving [S34]. Design implication: spread protein across meals (≈20–30 g per main meal for adults; more per meal for elderly) rather than loading one meal. Total daily protein matters most; distribution optimises muscle outcome — highly relevant for elderly family members (doc 5).
+- **Per-meal dose and distribution (emerging→established for adults; clear for older adults):** MPS plateaus near **0.24 g/kg per meal in young men** and near **0.40 g/kg per meal in men ~71 years** [S33 — retrospective dose–response pooling; the older-men breakpoint is borderline, p = .055]; elderly respond to 20 g (rest) up to 40 g (post-exercise) per serving [S34]. Design implication: spread protein across meals (≈20–30 g per main meal for adults; more per meal for elderly) rather than loading one meal. Total daily protein matters most; distribution optimises muscle outcome — highly relevant for elderly family members (doc 5).
 - The often-repeated "body can only use 25–30 g per meal" claim is an **over-simplification**: excess is oxidised/used, not wasted-and-stored-as-muscle, but MPS stimulation does saturate per meal [S33, S34]. Treated as *nuanced*, not myth-fact.
 
 ### 2.4 Essential amino acids (established, [S9])
@@ -108,7 +108,7 @@ Nine indispensable AAs — histidine, isoleucine, leucine, lysine, methionine, p
 
 - AMDR (NRC/IOM cross-reference [S59]): 45–65% of energy; ICMR-NIN 2024 guidelines cap **cereals at ≤45% of total energy** for Indians, noting current intakes are 50–70% [S4].
 - **Fibre:** WHO ≥25 g/day naturally-occurring fibre for adults ≥10 y (15–21 g for children 2–5 / 6–9 y) [S5]; ICMR adult target ≈40 g/day region (ICMR-NIN guidance; exact 2020 figure to be confirmed from [S2] full book — flagged in doc 11).
-- **Glycaemic index/load:** GI is variety- and processing-dependent. Verified Indian data: parboiling lowers rice GI (≈83 → ≈67 [S16]; BPT variety 82.5 → 58.7 [S18]); brown rice GI ≈57.6 vs white ≈79.6 [S17]; adding legumes to rice meals further lowers glycaemic response [S18]; cooling-and-reheating rice forms **resistant starch type 3 (RS3)** — ~0.64 → 1.65 g/100 g across fresh → refrigerated+reheated [S19, S20] — with lower postprandial glucose, **but** in insulin-treated type-1 diabetics cooling increased hypoglycaemic episodes [S19]: a real interaction to respect in diabetic households (doc 7).
+- **Glycaemic index/load:** GI is variety- and processing-dependent. Verified Indian data: parboiling lowers rice GI (≈83 → ≈67 [S16]; BPT variety 82.5 → 58.7 [S18]); brown rice GI ≈57.6 vs white ≈79.6 [S17]; adding legumes to rice meals further lowers glycaemic response [S18]; cooling-and-reheating rice forms **resistant starch type 3 (RS3)** — the RS3 fraction ~0.64 → 1.65 g/100 g across fresh → refrigerated+reheated [S20, Grade-C summary]; the type-1-diabetes RCT itself measured total RS 7.5 → 12.0 g/100 g with 24 h cooling + reheating and found lower postprandial glucose, **but** more hypoglycaemic episodes on standard insulin [S19]: a real interaction to respect in diabetic households (doc 7).
 - South Indian implication: rice is not "the problem"; **portion, polishing degree, accompaniments (dal/veg/fat/protein slowing gastric emptying), and meal sequencing** are the levers — consistent with approved methodology §5.5.
 
 ### 3.2 Fat (established + Indian specifics)
@@ -126,7 +126,7 @@ Nine indispensable AAs — histidine, isoleucine, leucine, lysine, methionine, p
 | Sunflower | 10–13% | 20–25% | 60–65% | High n-6; rotate, don't monoculture |
 | Rice bran | 18–20% | 38–42% | 30% | Neutral; good all-rounder |
 | Coconut | 82–90% | 6–8% | 2–6% | Coastal TN flavor/texture; treat as SFA |
-| Ghee | 60–65% | 25–30% | 3–5% | Flavor-finish fat; see §3.3 |
+| Ghee | 60–65% | 25–30% | 3–5% | Flavor-finish fat; evidence below (§3.2) |
 | Palm oil | ~48–50% | ~38% | ~10% | Cheap; increasingly common; SFA-heavy |
 
 - **Ghee evidence status:** isoenergetic crossover RCT (n=30): ghee raised **apoB (+0.09 g/L) and non-HDL-C (+0.53 mmol/L) vs olive oil** [S46, Grade A]; a 2025 meta-analysis (~20k participants) found ghee–CHD association non-significant (OR 1.15, CI 0.71–1.59) with neutral lipids [S47, Grade B/C]. Net position (established-leaning): **ghee is acceptable as a small finishing fat within SFA <10% E — not a health food to be increased** ("finishing fat, not cooking fat" in our system).
@@ -180,7 +180,7 @@ Adult values ✅ [S1 Tables 3–4]:
 
 **Iron deep-dive (highest-stakes mineral for this project):**
 - Heme iron (meat/fish) ~15–35% absorbed; non-heme (plants/fortified) ~2–20%, strongly modulated by the meal matrix.
-- **Inhibitors:** phytates (dals, grains — reduced by fermentation/germination: idli/dosa batter fermentation raised iron bioaccessibility +277%/+127% [S21]; phytase activation [S22]); **tea/coffee polyphenols** — black tea with an Indian rice meal cut iron absorption **49–66%** [S38]; tannin reviews concur [S39]; calcium (large doses) also competes.
+- **Inhibitors:** phytates (dals, grains — reduced by fermentation: idli/dosa batter fermentation raised iron bioaccessibility +277%/+127% and zinc 71%/50% [S21]; phytase activation [S22] — composition-specific: multi-legume dhokla-type batter showed **no** mineral gain, and germination raised iron (+20–62%) but **lowered** zinc (−38–44%) [S21]; in-vitro basis); **tea/coffee polyphenols** — black tea with an Indian rice meal cut iron absorption **49–66%** [S38]; tannin reviews concur [S39]; calcium (large doses) also competes.
 - **Enhancers:** ascorbic acid (+270–350% [S38]); meat/fish factor; fermentation (above).
 - Practical household protocol (docs 7–8): lemon/amla/guava/tomato with iron-rich meals; tea/coffee ≥1 h away from meals; fermented batters as iron-bioavailability assets; heme sources for at-risk members; screening per physician for women/adolescents.
 
@@ -230,6 +230,8 @@ Adult values ✅ [S1 Tables 3–4]:
 | Salt intake | ≈8–11 g/day vs WHO <5 g | [S13], [S14] |
 | Edible oil | ≈2× the visible-fat benchmark | [S15, C] |
 
+Notes: the ~101 M / ~136 M absolute counts above are contemporaneous press figures for India's population (the paper reports percentages); the 81.2% dyslipidaemia figure comes from a tested subset (18,492 of 25,647 invited) [S12].
+
 **Double burden:** undernutrition pockets (anaemia, stunting, B12, calcium) coexist with obesity/diabetes — one family menu must simultaneously *add* iron/calcium/fibre/B12-dense foods and *trim* oil/salt/refined carbs/sugar. This is precisely the "balanced without bland" design problem the approved methodology addresses.
 
 ## 10. Evidence status register (this document)
@@ -240,7 +242,7 @@ Adult values ✅ [S1 Tables 3–4]:
 | EAR-based planning recommendation | **Established (official)** [S1] |
 | Parboiled/brown rice GI ordering; RS3 from cooling | **Established with variation** (variety/method-dependent) [S16–S20] |
 | Fermentation ↑Fe/Zn bioaccessibility | **Established (in-vitro + mechanistic; human translation directional)** [S21, S22] |
-| Tea–iron inhibition magnitude | **Established direction; magnitude varies by study (21–67%)** [S38, S39] |
+| Tea–iron inhibition magnitude | **Established direction; 49–67% for 1–2 cups in Indian women [S38]; meal- and iron-status-dependent [S39]** |
 | Per-meal protein dose ~0.24 g/kg (young) / ~0.40 (old) | **Established for MPS endpoints; whole-body "use" is broader** [S33, S34] |
 | Eggs ≤1/day and CVD | **Consistent null in large cohorts; ≤1/day pragmatic ceiling; cancer-mortality signal uncertain** [S35–S37] |
 | Ghee: SFA-dense; raises apoB/non-HDL vs olive oil; CHD risk unproven | **RCT signal established; meta-analytic risk estimate uncertain** [S46, S47] |

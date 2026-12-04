@@ -27,6 +27,8 @@ Governing rule (methodology v1.1, R3): every number below is tagged ✅ **verifi
 | Pregnancy | +GWG | +350 | — |
 | Lactation 0–6 m / 7–12 m | — | +600 / +520 | — |
 
+> Source note: ICMR's own tables disagree for 1–3 y (Table 1a: 1070; Table 1b: 1110 — the kcal/kg column supports 1070); the range is carried pending full-book confirmation [S1, S2].
+
 ### 1.2 Protein (g/kg/day EAR / RDA; daily totals at reference weights)
 
 | Group | EAR | RDA | RDA daily total |
@@ -53,7 +55,7 @@ Footnotes ✅ [S1]: cereal-based low-quality diets → **1 g/kg/day**; target di
 ## 2. Infants (0–24 months)
 
 - **0–6 months: exclusive breastfeeding** — no foods, no water (established WHO/UNICEF guidance [S62]). The planner's role: feed the *mother* well (+600 kcal, +16.9 g protein RDA [S1]; traditional postpartum foods (kurma/kadai sweet, methi dishes, curd-based drinks) — keep evidence-honest: total energy/protein adequacy matters most; herbal galactagogue claims mostly uncertain).
-- **6–12 months:** complementary feeding starts *alongside* continued breastfeeding; first foods are iron-rich (mashed beans/dal, small-fish paste with bones where safe, egg, ragi preparations) + vitamin-C partners for absorption [S38]; textures progression (mash → soft lumps); **no honey <1 y** (infant botulism), no added salt/sugar, strict food hygiene (doc 6 §g).
+- **6–12 months:** complementary feeding starts *alongside* continued breastfeeding; first foods are iron-rich (mashed beans/dal, small-fish paste with bones where safe, egg, ragi preparations) + vitamin-C partners for absorption [S38]; textures progression (mash → soft lumps); **no honey <1 y** (infant botulism), no added salt/sugar, strict food hygiene (doc 6 §7, §11).
 - **12–24 months:** family foods, softened & cut safely; milk transitions to family cup (whole milk ~350–500 ml/day capacity — excessive milk displaces iron → anemia risk); 3 meals + 1–2 snacks structure.
 - Energy needs are the highest per kg of life (90 → 80 → 83 kcal/kg/day ✅) — **growth is the priority; no restrictions ever.**
 
@@ -61,7 +63,7 @@ Footnotes ✅ [S1]: cereal-based low-quality diets → **1 g/kg/day**; target di
 
 - Requirements ✅ §1 tables; micronutrient RDAs for this band live in the full ICMR book [S2] (Stage 1C extraction — flagged gap, doc 11).
 - **Priorities:** iron (cognition + growth; NFHS-5 anaemia 67.1% in 6–59 mo [S11] — even preschool data show the burden), calcium (bone matrix), protein 0.70–0.97 g/kg ✅, variety exposure (neophobia is normal — repeated low-pressure exposure works; no food bribes/battles).
-- **Meal structure:** 3 meals + 2 snacks; breakfast matters for school-day performance (observational association with diet quality [S44]); tiffin safety rules (doc 6 §g).
+- **Meal structure:** 3 meals + 2 snacks; breakfast regularity matters practically — skipped breakfast associates with larger waist circumference and worse insulin/lipid profiles in adulthood (observational [S44]); direct school-performance evidence is weaker/mixed, so the stance is "anchors the day," not "boosts grades"; tiffin safety rules (doc 6 §7, §11).
 - **Never:** calorie caps, weight-loss framing, "clean eating" language. Portion *guidance* only when weight-for-age flags under/over nutrition — always pediatrician-directed.
 - Practical TN applications: idli+sambar (fermentation → iron [S21]), ragi porridge (calcium), sundal snacks (protein), banana/guava with meals (vitamin C + iron), tea away from meals [S38].
 
@@ -92,16 +94,16 @@ Footnotes ✅ [S1]: cereal-based low-quality diets → **1 g/kg/day**; target di
 
 - Energy +350 kcal (pregnancy), +600/+520 (lactation 0–6/7–12 m) ✅; protein +9.5/+22.0 and +16.9/+13.2 g ✅ [S1].
 - Critical nutrients: folate (periconceptional), iron (+ demand), calcium, iodine (iodised salt + seafood), B12 (veg households — higher risk [S48]), DHA (cooked small fish 2–3×/week — low-mercury advantage of sardine/anchovy), choline (egg).
-- **Food safety is stricter** (doc 6 §g): no raw/undercooked eggs or meat, pasteurised dairy only, reheated leftovers to rolling boil, washed produce — listeriosis/salmonella risk management.
+- **Food safety is stricter** (doc 6 §7, §11): no raw/undercooked eggs or meat, pasteurised dairy only, reheated leftovers to rolling boil, washed produce — listeriosis/salmonella risk management.
 - Weight-gain targets: obstetrician-directed (IOM/NRC ranges), never planner-set.
 
 ## 8. Elderly (60+)
 
 - **Anabolic resistance (verified):** MPS response to a protein bolus is blunted with age — plateau shifts from ≈0.24 g/kg/meal (young) to ≈0.40 g/kg/meal (~71 y) [S33]; older adults respond to 20 g whey at rest, 40 g post-exercise [S34]. Practical: **25–35 g protein per main meal** (e.g., adding curd/egg/sambar-dal density/fish), not one big dinner-load.
-- ICMR elderly bands exist in the full book [S2] (energy scales down with lean mass loss; protein remains ≥0.83 g/kg ✅ floor with the low-quality-diet 1 g/kg footnote relevant for cereal-heavy elderly diets).
+- ICMR elderly-specific bands: the 2020 brief note shows adult bands only — confirm elderly detail from the full book [S2] at Stage 1C (energy scales down with lean mass loss; protein remains ≥0.83 g/kg ✅ floor, with the low-quality-diet 1 g/kg footnote relevant for cereal-heavy elderly diets).
 - Priorities: B12 (gastric atrophy + acid-reducing medicines → deficiency risk; test/physician-guided [S48–S50]), calcium+vitamin D (bone loss; falls), protein (sarcopenia prevention + movement), fibre+fluids (constipation; thirst sensation blunts — scheduled offering), potassium-rich foods (BP; physician caveat for kidney disease).
 - **Same menu, adapted texture:** soft-cooked versions of family dishes (more water in kootu/sambar, pressure-cooked vegetables, fish cut small with soft bones eaten — sardine calcium [S41]), spice moderation *individual* (not blanket blandness), smaller frequent meals if appetite is low. Elderly eat the family food — modified, not replaced.
-- Stricter food safety (doc 6 §g).
+- Stricter food safety (doc 6 §7, §11).
 
 ## 9. Physically active vs sedentary members
 
@@ -129,12 +131,12 @@ Footnotes ✅ [S1]: cereal-based low-quality diets → **1 g/kg/day**; target di
 | Protein | 0.83 g/kg RDA ✅ (1 g/kg footnote for low-quality cereal diets) | 0.87–1.40 g/kg by band ✅ — *higher per kg than adults* (growth) |
 | Weight goals | optional, supervised | only via pediatrician if growth-flagged |
 | Meal autonomy | planned portions | guided portions; child self-regulation respected at snacks |
-| Food safety | standard | stricter (infants/children — doc 6 §g) |
+| Food safety | standard | stricter (infants/children — doc 6 §7, §11) |
 | Supplements | physician-directed | physician/pediatrician-directed only (IAP guidance [S53]) |
 
 ## 12. Growth monitoring (children/adolescents)
 
-Monthly weight (+ quarterly height where possible) vs ICMR/ICDS growth references and WHO Child Growth Standards [S53 context]; trajectory (not single points) drives adjustments; sustained deviation → pediatric review flag in the system, never self-prescription.
+Monthly weight (+ quarterly height where possible) vs ICMR/ICDS growth references and WHO Child Growth Standards (named standards — not [S53], which is the IAP vitamin-D guideline); trajectory (not single points) drives adjustments; sustained deviation → pediatric review flag in the system, never self-prescription.
 
 ## 13. Evidence status & gaps (carried to doc 11)
 

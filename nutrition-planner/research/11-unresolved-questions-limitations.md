@@ -42,13 +42,13 @@ Honesty register required by the brief (Sections 3–4, 6): what this research p
 | Ghee & CHD | RCT: apoB/non-HDL ↑ vs olive oil [S46]; meta: OR 1.15 ns [S47] | Finishing-fat role; SFA ceiling; no health-halo claims |
 | Salt intake mean | 10.98 g/day (systematic review [S13]) vs 8.0 g/day (spot-urine survey [S14]) | Planning range "≈8–11 g"; reduction target unchanged |
 | Eggs & mortality | CVD null [S35, S36] vs possible cancer-mortality signal at high intake (low-moderate certainty) [S37] | ≤1/day pragmatic ceiling |
-| Tea–iron inhibition magnitude | 21% to 66% across studies [S38, S39] | "≥45–60 min away from meals" rule covers the range |
+| Tea–iron inhibition magnitude | 49–67% for 1–2 cups in Indian women [S38]; meal-/iron-status-dependent per review [S39] | "≥45–60 min away from meals" rule covers the range |
 | Seed-oil fear vs consensus | Online claims vs ICMR/WHO unsaturated-substitution position [S5, S1] | Follow institutional consensus; variety + heat-appropriateness |
 
 ## 4. Limitations of this research phase (stated plainly)
 
 1. **No laboratory analysis** — dish/ingredient numbers are composition-engineered estimates, not measurements; the Stage 1C calculator + pilot spot-checks are the correction mechanism (doc 3 §7).
-2. **Source access limits** — a subset of sources (Grade B/C: media summaries, education sites) were used only directionally and cross-checked where possible; URL verification was performed during this phase (2026-12-04) for all linked sources; named-standard entries (TRS 916/926, NRC DRIs, FSSAI, ICMR full book) are traceable but were not re-downloaded here.
+2. **Source access limits** — a subset of sources (Grade B/C: media summaries, education sites) were used only directionally and cross-checked where possible; URL verification was performed during this phase (2026-12-04) for all linked sources; named-standard entries (TRS 916/926, NRC DRIs, FSSAI, ICMR full book) are traceable but were not re-downloaded here. The independent audit (doc 13, 2026-12-04) re-verified the load-bearing primary sources, added [S64] (Davy 2008) with URL, and corrected three author attributions and one publication year in doc 10.
 3. **No primary extraction of the full ICMR 2020 book or IFCT PDFs** — verified values came from the brief note [S1] and search-verified summaries; full-table extraction is scheduled (doc 3 §7, gap §2.1–2.2).
 4. **Prices intentionally not continuously tracked** (per Stage 1B instruction): methodology Appendix D seed prices are dated (Dec 2026) illustrations; the household's own log governs from Stage 1B.
 5. **Culinary descriptions** draw on published regional sources [S54–S58] + established cultural knowledge; dish variants within TN are wide — family recipes (Stage 1A/1B capture) will arbitrate local truth.
